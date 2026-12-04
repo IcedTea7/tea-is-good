@@ -1,3 +1,3 @@
-Tea is pretty good!
+Iced tea is pretty good!
 
-![Image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStzhWMjY3eCCoSkeFiIj1DHfvOIuDyOsHDeqN-kSg2rw&s=10)
+![Iced Tea](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStzhWMjY3eCCoSkeFiIj1DHfvOIuDyOsHDeqN-kSg2rw&s=10)
