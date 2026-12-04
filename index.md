@@ -6,4 +6,5 @@ Horizontal Rule:
 ---
 
 Me when iced tea:
-[![Wylder](https://i.redd.it/9vlg1j6r2nof1.jpg)
+
+![Wylder](https://i.redd.it/9vlg1j6r2nof1.jpg)
